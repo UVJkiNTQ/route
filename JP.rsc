@@ -742,7 +742,6 @@ add list=JP address=23.98.57.64/26 comment=JP-IP
 add list=JP address=23.100.96.0/20 comment=JP-IP
 add list=JP address=23.102.64.0/19 comment=JP-IP
 add list=JP address=23.103.138.16/28 comment=JP-IP
-add list=JP address=23.103.138.32/28 comment=JP-IP
 add list=JP address=23.103.232.0/25 comment=JP-IP
 add list=JP address=23.103.235.0/24 comment=JP-IP
 add list=JP address=23.106.128.0/20 comment=JP-IP
@@ -888,9 +887,11 @@ add list=JP address=23.226.37.0/24 comment=JP-IP
 add list=JP address=23.226.45.0/24 comment=JP-IP
 add list=JP address=23.226.222.0/24 comment=JP-IP
 add list=JP address=23.227.220.0/22 comment=JP-IP
+add list=JP address=23.230.47.0/24 comment=JP-IP
 add list=JP address=23.230.142.0/23 comment=JP-IP
 add list=JP address=23.230.209.0/24 comment=JP-IP
 add list=JP address=23.230.229.0/24 comment=JP-IP
+add list=JP address=23.230.237.0/24 comment=JP-IP
 add list=JP address=23.230.246.0/24 comment=JP-IP
 add list=JP address=23.232.128.0/22 comment=JP-IP
 add list=JP address=23.232.132.0/24 comment=JP-IP
@@ -1117,7 +1118,12 @@ add list=JP address=32.114.83.10/32 comment=JP-IP
 add list=JP address=32.114.83.118/32 comment=JP-IP
 add list=JP address=32.114.83.122/32 comment=JP-IP
 add list=JP address=32.114.83.126/32 comment=JP-IP
-add list=JP address=32.114.90.0/24 comment=JP-IP
+add list=JP address=32.114.90.0/25 comment=JP-IP
+add list=JP address=32.114.90.128/26 comment=JP-IP
+add list=JP address=32.114.90.192/27 comment=JP-IP
+add list=JP address=32.114.90.224/28 comment=JP-IP
+add list=JP address=32.114.90.240/29 comment=JP-IP
+add list=JP address=32.114.90.248/30 comment=JP-IP
 add list=JP address=32.114.93.174/32 comment=JP-IP
 add list=JP address=32.114.94.212/30 comment=JP-IP
 add list=JP address=32.114.94.232/30 comment=JP-IP
@@ -1125,6 +1131,7 @@ add list=JP address=32.114.104.46/32 comment=JP-IP
 add list=JP address=32.114.104.102/32 comment=JP-IP
 add list=JP address=32.114.104.194/32 comment=JP-IP
 add list=JP address=32.114.106.2/32 comment=JP-IP
+add list=JP address=32.114.106.40/30 comment=JP-IP
 add list=JP address=32.114.113.78/32 comment=JP-IP
 add list=JP address=32.114.115.166/32 comment=JP-IP
 add list=JP address=32.114.115.178/32 comment=JP-IP
@@ -1146,7 +1153,9 @@ add list=JP address=32.114.127.10/32 comment=JP-IP
 add list=JP address=32.117.136.78/32 comment=JP-IP
 add list=JP address=32.117.136.86/32 comment=JP-IP
 add list=JP address=32.117.136.192/30 comment=JP-IP
-add list=JP address=32.117.136.200/29 comment=JP-IP
+add list=JP address=32.117.136.200/30 comment=JP-IP
+add list=JP address=32.117.136.204/31 comment=JP-IP
+add list=JP address=32.117.136.207/32 comment=JP-IP
 add list=JP address=32.117.136.208/28 comment=JP-IP
 add list=JP address=32.117.164.14/32 comment=JP-IP
 add list=JP address=32.117.164.176/29 comment=JP-IP
@@ -1230,7 +1239,6 @@ add list=JP address=36.52.0.0/14 comment=JP-IP
 add list=JP address=36.240.0.0/13 comment=JP-IP
 add list=JP address=36.255.36.0/22 comment=JP-IP
 add list=JP address=36.255.78.0/23 comment=JP-IP
-add list=JP address=36.255.120.0/22 comment=JP-IP
 add list=JP address=36.255.160.0/22 comment=JP-IP
 add list=JP address=36.255.206.0/24 comment=JP-IP
 add list=JP address=36.255.216.0/22 comment=JP-IP
@@ -1248,6 +1256,7 @@ add list=JP address=37.156.216.136/29 comment=JP-IP
 add list=JP address=37.156.216.144/28 comment=JP-IP
 add list=JP address=37.202.200.0/24 comment=JP-IP
 add list=JP address=37.228.64.0/22 comment=JP-IP
+add list=JP address=37.228.70.0/23 comment=JP-IP
 add list=JP address=37.252.228.0/23 comment=JP-IP
 add list=JP address=38.3.220.0/24 comment=JP-IP
 add list=JP address=38.6.0.0/18 comment=JP-IP
@@ -1610,6 +1619,7 @@ add list=JP address=40.105.100.0/23 comment=JP-IP
 add list=JP address=40.105.102.0/24 comment=JP-IP
 add list=JP address=40.105.105.0/24 comment=JP-IP
 add list=JP address=40.105.125.0/24 comment=JP-IP
+add list=JP address=40.105.126.0/24 comment=JP-IP
 add list=JP address=40.107.74.0/23 comment=JP-IP
 add list=JP address=40.107.76.0/24 comment=JP-IP
 add list=JP address=40.107.113.0/24 comment=JP-IP
@@ -1627,7 +1637,8 @@ add list=JP address=40.120.183.0/25 comment=JP-IP
 add list=JP address=40.120.183.128/26 comment=JP-IP
 add list=JP address=40.120.183.192/27 comment=JP-IP
 add list=JP address=40.120.183.224/28 comment=JP-IP
-add list=JP address=40.120.183.240/30 comment=JP-IP
+add list=JP address=40.120.183.240/29 comment=JP-IP
+add list=JP address=40.120.183.248/30 comment=JP-IP
 add list=JP address=40.126.13.0/24 comment=JP-IP
 add list=JP address=40.126.37.0/24 comment=JP-IP
 add list=JP address=40.126.38.0/24 comment=JP-IP
@@ -1841,14 +1852,27 @@ add list=JP address=45.33.161.0/24 comment=JP-IP
 add list=JP address=45.38.47.0/24 comment=JP-IP
 add list=JP address=45.38.103.0/24 comment=JP-IP
 add list=JP address=45.38.104.0/24 comment=JP-IP
+add list=JP address=45.38.188.0/24 comment=JP-IP
+add list=JP address=45.38.202.0/24 comment=JP-IP
+add list=JP address=45.38.211.0/24 comment=JP-IP
+add list=JP address=45.38.217.0/24 comment=JP-IP
+add list=JP address=45.38.221.0/24 comment=JP-IP
+add list=JP address=45.38.251.0/24 comment=JP-IP
+add list=JP address=45.38.254.0/24 comment=JP-IP
 add list=JP address=45.39.42.0/24 comment=JP-IP
 add list=JP address=45.39.47.0/24 comment=JP-IP
+add list=JP address=45.39.48.0/24 comment=JP-IP
+add list=JP address=45.39.86.0/24 comment=JP-IP
+add list=JP address=45.39.98.0/24 comment=JP-IP
 add list=JP address=45.39.102.0/24 comment=JP-IP
+add list=JP address=45.39.107.0/24 comment=JP-IP
 add list=JP address=45.39.146.0/24 comment=JP-IP
 add list=JP address=45.39.151.0/24 comment=JP-IP
 add list=JP address=45.39.152.0/24 comment=JP-IP
 add list=JP address=45.39.159.0/24 comment=JP-IP
+add list=JP address=45.39.171.0/24 comment=JP-IP
 add list=JP address=45.39.179.0/24 comment=JP-IP
+add list=JP address=45.39.180.0/24 comment=JP-IP
 add list=JP address=45.39.185.0/24 comment=JP-IP
 add list=JP address=45.39.186.0/24 comment=JP-IP
 add list=JP address=45.39.189.0/24 comment=JP-IP
@@ -3500,6 +3524,7 @@ add list=JP address=79.176.52.0/24 comment=JP-IP
 add list=JP address=79.176.54.0/24 comment=JP-IP
 add list=JP address=79.176.58.0/24 comment=JP-IP
 add list=JP address=79.176.60.0/24 comment=JP-IP
+add list=JP address=79.182.205.0/24 comment=JP-IP
 add list=JP address=79.182.236.0/24 comment=JP-IP
 add list=JP address=79.182.239.0/24 comment=JP-IP
 add list=JP address=79.182.248.0/23 comment=JP-IP
@@ -3515,6 +3540,7 @@ add list=JP address=81.16.184.0/23 comment=JP-IP
 add list=JP address=81.23.208.0/20 comment=JP-IP
 add list=JP address=81.31.198.0/24 comment=JP-IP
 add list=JP address=81.168.111.136/31 comment=JP-IP
+add list=JP address=81.168.111.140/31 comment=JP-IP
 add list=JP address=81.168.123.0/24 comment=JP-IP
 add list=JP address=81.180.113.0/24 comment=JP-IP
 add list=JP address=81.180.122.0/23 comment=JP-IP
@@ -3596,7 +3622,6 @@ add list=JP address=82.153.153.0/24 comment=JP-IP
 add list=JP address=82.153.156.0/24 comment=JP-IP
 add list=JP address=82.153.200.0/24 comment=JP-IP
 add list=JP address=82.158.123.0/24 comment=JP-IP
-add list=JP address=82.163.10.0/23 comment=JP-IP
 add list=JP address=83.137.155.0/24 comment=JP-IP
 add list=JP address=83.168.124.0/24 comment=JP-IP
 add list=JP address=83.217.231.16/29 comment=JP-IP
@@ -3824,7 +3849,6 @@ add list=JP address=92.202.0.0/15 comment=JP-IP
 add list=JP address=92.223.46.0/24 comment=JP-IP
 add list=JP address=92.223.63.0/24 comment=JP-IP
 add list=JP address=93.93.244.0/23 comment=JP-IP
-add list=JP address=93.95.118.0/24 comment=JP-IP
 add list=JP address=93.113.109.96/29 comment=JP-IP
 add list=JP address=93.113.109.224/29 comment=JP-IP
 add list=JP address=93.118.40.0/22 comment=JP-IP
@@ -4171,6 +4195,7 @@ add list=JP address=103.29.48.0/22 comment=JP-IP
 add list=JP address=103.29.68.0/22 comment=JP-IP
 add list=JP address=103.29.113.0/24 comment=JP-IP
 add list=JP address=103.29.176.0/22 comment=JP-IP
+add list=JP address=103.30.32.0/22 comment=JP-IP
 add list=JP address=103.30.52.0/22 comment=JP-IP
 add list=JP address=103.30.164.0/22 comment=JP-IP
 add list=JP address=103.30.240.0/22 comment=JP-IP
@@ -4286,6 +4311,7 @@ add list=JP address=103.57.100.0/22 comment=JP-IP
 add list=JP address=103.57.144.0/22 comment=JP-IP
 add list=JP address=103.58.68.0/22 comment=JP-IP
 add list=JP address=103.59.89.0/24 comment=JP-IP
+add list=JP address=103.59.100.0/22 comment=JP-IP
 add list=JP address=103.59.136.0/22 comment=JP-IP
 add list=JP address=103.60.36.0/22 comment=JP-IP
 add list=JP address=103.60.224.0/22 comment=JP-IP
@@ -4914,6 +4940,10 @@ add list=JP address=104.28.83.109/32 comment=JP-IP
 add list=JP address=104.28.83.110/31 comment=JP-IP
 add list=JP address=104.28.83.112/28 comment=JP-IP
 add list=JP address=104.28.83.128/25 comment=JP-IP
+add list=JP address=104.28.98.75/32 comment=JP-IP
+add list=JP address=104.28.98.116/30 comment=JP-IP
+add list=JP address=104.28.98.120/29 comment=JP-IP
+add list=JP address=104.28.98.128/25 comment=JP-IP
 add list=JP address=104.28.99.74/31 comment=JP-IP
 add list=JP address=104.28.99.76/31 comment=JP-IP
 add list=JP address=104.28.99.80/31 comment=JP-IP
@@ -5088,18 +5118,23 @@ add list=JP address=104.28.156.184/31 comment=JP-IP
 add list=JP address=104.28.156.247/32 comment=JP-IP
 add list=JP address=104.28.157.13/32 comment=JP-IP
 add list=JP address=104.28.157.14/31 comment=JP-IP
-add list=JP address=104.28.157.16/28 comment=JP-IP
-add list=JP address=104.28.157.32/28 comment=JP-IP
-add list=JP address=104.28.157.48/30 comment=JP-IP
+add list=JP address=104.28.157.16/30 comment=JP-IP
+add list=JP address=104.28.157.25/32 comment=JP-IP
+add list=JP address=104.28.157.26/32 comment=JP-IP
+add list=JP address=104.28.157.29/32 comment=JP-IP
+add list=JP address=104.28.157.30/31 comment=JP-IP
+add list=JP address=104.28.157.32/30 comment=JP-IP
+add list=JP address=104.28.157.36/32 comment=JP-IP
+add list=JP address=104.28.157.38/31 comment=JP-IP
+add list=JP address=104.28.157.40/30 comment=JP-IP
+add list=JP address=104.28.157.44/31 comment=JP-IP
+add list=JP address=104.28.157.51/32 comment=JP-IP
 add list=JP address=104.28.157.52/31 comment=JP-IP
 add list=JP address=104.28.157.54/32 comment=JP-IP
 add list=JP address=104.28.157.129/32 comment=JP-IP
 add list=JP address=104.28.157.130/32 comment=JP-IP
 add list=JP address=104.28.157.135/32 comment=JP-IP
 add list=JP address=104.28.157.183/32 comment=JP-IP
-add list=JP address=104.28.157.203/32 comment=JP-IP
-add list=JP address=104.28.157.204/31 comment=JP-IP
-add list=JP address=104.28.157.206/32 comment=JP-IP
 add list=JP address=104.28.158.1/32 comment=JP-IP
 add list=JP address=104.28.158.58/31 comment=JP-IP
 add list=JP address=104.28.158.61/32 comment=JP-IP
@@ -5973,6 +6008,8 @@ add list=JP address=104.30.182.92/32 comment=JP-IP
 add list=JP address=104.30.182.170/32 comment=JP-IP
 add list=JP address=104.30.182.174/32 comment=JP-IP
 add list=JP address=104.30.182.204/32 comment=JP-IP
+add list=JP address=104.30.183.75/32 comment=JP-IP
+add list=JP address=104.30.183.76/32 comment=JP-IP
 add list=JP address=104.41.160.0/19 comment=JP-IP
 add list=JP address=104.44.88.224/27 comment=JP-IP
 add list=JP address=104.44.91.224/27 comment=JP-IP
@@ -6067,11 +6104,13 @@ add list=JP address=104.161.144.0/20 comment=JP-IP
 add list=JP address=104.161.168.0/21 comment=JP-IP
 add list=JP address=104.161.242.0/23 comment=JP-IP
 add list=JP address=104.164.13.0/24 comment=JP-IP
+add list=JP address=104.164.33.0/24 comment=JP-IP
 add list=JP address=104.164.85.0/24 comment=JP-IP
 add list=JP address=104.164.92.0/24 comment=JP-IP
 add list=JP address=104.164.98.0/24 comment=JP-IP
 add list=JP address=104.164.100.0/23 comment=JP-IP
 add list=JP address=104.164.132.0/23 comment=JP-IP
+add list=JP address=104.164.185.0/24 comment=JP-IP
 add list=JP address=104.164.190.0/24 comment=JP-IP
 add list=JP address=104.164.204.0/24 comment=JP-IP
 add list=JP address=104.164.238.0/24 comment=JP-IP
@@ -6087,6 +6126,7 @@ add list=JP address=104.165.202.0/24 comment=JP-IP
 add list=JP address=104.165.211.0/24 comment=JP-IP
 add list=JP address=104.165.213.0/24 comment=JP-IP
 add list=JP address=104.165.227.0/24 comment=JP-IP
+add list=JP address=104.165.236.0/24 comment=JP-IP
 add list=JP address=104.165.251.0/24 comment=JP-IP
 add list=JP address=104.165.254.0/24 comment=JP-IP
 add list=JP address=104.166.172.0/24 comment=JP-IP
@@ -6112,6 +6152,7 @@ add list=JP address=104.234.184.0/24 comment=JP-IP
 add list=JP address=104.238.148.0/22 comment=JP-IP
 add list=JP address=104.238.160.0/23 comment=JP-IP
 add list=JP address=104.245.9.0/24 comment=JP-IP
+add list=JP address=104.249.15.128/25 comment=JP-IP
 add list=JP address=104.249.160.0/24 comment=JP-IP
 add list=JP address=104.251.144.0/20 comment=JP-IP
 add list=JP address=104.251.228.0/22 comment=JP-IP
@@ -6125,6 +6166,10 @@ add list=JP address=104.252.202.0/24 comment=JP-IP
 add list=JP address=104.252.204.0/23 comment=JP-IP
 add list=JP address=104.253.94.0/24 comment=JP-IP
 add list=JP address=104.253.98.0/24 comment=JP-IP
+add list=JP address=104.253.117.0/24 comment=JP-IP
+add list=JP address=104.253.119.0/24 comment=JP-IP
+add list=JP address=104.253.154.0/24 comment=JP-IP
+add list=JP address=104.253.189.0/24 comment=JP-IP
 add list=JP address=104.253.239.0/24 comment=JP-IP
 add list=JP address=104.254.120.8/29 comment=JP-IP
 add list=JP address=104.254.120.56/29 comment=JP-IP
@@ -7428,6 +7473,7 @@ add list=JP address=136.23.51.96/28 comment=JP-IP
 add list=JP address=136.23.51.112/29 comment=JP-IP
 add list=JP address=136.23.51.128/25 comment=JP-IP
 add list=JP address=136.110.64.0/18 comment=JP-IP
+add list=JP address=136.144.52.0/23 comment=JP-IP
 add list=JP address=136.187.0.0/16 comment=JP-IP
 add list=JP address=136.198.0.0/16 comment=JP-IP
 add list=JP address=136.226.238.0/23 comment=JP-IP
@@ -7622,6 +7668,7 @@ add list=JP address=141.226.227.0/24 comment=JP-IP
 add list=JP address=141.228.192.0/23 comment=JP-IP
 add list=JP address=141.229.14.0/24 comment=JP-IP
 add list=JP address=141.229.40.0/23 comment=JP-IP
+add list=JP address=141.229.102.0/23 comment=JP-IP
 add list=JP address=142.91.104.0/21 comment=JP-IP
 add list=JP address=142.111.34.0/24 comment=JP-IP
 add list=JP address=142.111.52.0/24 comment=JP-IP
@@ -7635,10 +7682,12 @@ add list=JP address=142.228.234.0/24 comment=JP-IP
 add list=JP address=142.248.136.0/22 comment=JP-IP
 add list=JP address=142.248.150.0/23 comment=JP-IP
 add list=JP address=142.248.238.0/24 comment=JP-IP
+add list=JP address=142.249.62.0/24 comment=JP-IP
 add list=JP address=142.249.204.0/22 comment=JP-IP
 add list=JP address=142.252.172.0/24 comment=JP-IP
 add list=JP address=142.252.174.0/24 comment=JP-IP
 add list=JP address=142.252.177.0/24 comment=JP-IP
+add list=JP address=142.252.180.0/24 comment=JP-IP
 add list=JP address=142.252.183.0/24 comment=JP-IP
 add list=JP address=142.252.190.0/24 comment=JP-IP
 add list=JP address=142.252.214.0/24 comment=JP-IP
@@ -8396,7 +8445,8 @@ add list=JP address=154.18.1.240/28 comment=JP-IP
 add list=JP address=154.18.3.8/29 comment=JP-IP
 add list=JP address=154.18.4.240/30 comment=JP-IP
 add list=JP address=154.18.28.8/29 comment=JP-IP
-add list=JP address=154.18.28.16/29 comment=JP-IP
+add list=JP address=154.18.28.18/31 comment=JP-IP
+add list=JP address=154.18.28.20/30 comment=JP-IP
 add list=JP address=154.18.28.40/29 comment=JP-IP
 add list=JP address=154.18.28.48/28 comment=JP-IP
 add list=JP address=154.18.28.64/29 comment=JP-IP
@@ -8486,6 +8536,7 @@ add list=JP address=154.197.45.0/24 comment=JP-IP
 add list=JP address=154.197.51.0/24 comment=JP-IP
 add list=JP address=154.197.54.0/23 comment=JP-IP
 add list=JP address=154.197.62.0/24 comment=JP-IP
+add list=JP address=154.197.72.0/23 comment=JP-IP
 add list=JP address=154.197.86.0/23 comment=JP-IP
 add list=JP address=154.197.88.0/24 comment=JP-IP
 add list=JP address=154.197.92.0/24 comment=JP-IP
@@ -8522,7 +8573,6 @@ add list=JP address=155.117.155.0/24 comment=JP-IP
 add list=JP address=155.117.187.0/24 comment=JP-IP
 add list=JP address=155.133.7.0/24 comment=JP-IP
 add list=JP address=155.160.0.0/16 comment=JP-IP
-add list=JP address=155.181.48.0/22 comment=JP-IP
 add list=JP address=155.190.40.1/32 comment=JP-IP
 add list=JP address=155.190.40.2/31 comment=JP-IP
 add list=JP address=155.190.48.0/27 comment=JP-IP
@@ -8707,9 +8757,7 @@ add list=JP address=157.23.247.0/24 comment=JP-IP
 add list=JP address=157.23.248.46/32 comment=JP-IP
 add list=JP address=157.52.95.0/24 comment=JP-IP
 add list=JP address=157.52.121.0/24 comment=JP-IP
-add list=JP address=157.56.210.96/28 comment=JP-IP
 add list=JP address=157.56.210.184/29 comment=JP-IP
-add list=JP address=157.56.210.240/28 comment=JP-IP
 add list=JP address=157.56.232.8/29 comment=JP-IP
 add list=JP address=157.56.235.96/28 comment=JP-IP
 add list=JP address=157.63.0.0/16 comment=JP-IP
@@ -8886,7 +8934,6 @@ add list=JP address=160.86.0.0/16 comment=JP-IP
 add list=JP address=160.185.0.0/16 comment=JP-IP
 add list=JP address=160.186.0.0/16 comment=JP-IP
 add list=JP address=160.187.26.0/23 comment=JP-IP
-add list=JP address=160.187.28.0/23 comment=JP-IP
 add list=JP address=160.187.224.0/23 comment=JP-IP
 add list=JP address=160.188.0.0/15 comment=JP-IP
 add list=JP address=160.190.0.0/16 comment=JP-IP
@@ -8990,7 +9037,6 @@ add list=JP address=162.44.197.0/24 comment=JP-IP
 add list=JP address=162.44.201.0/24 comment=JP-IP
 add list=JP address=162.44.230.0/24 comment=JP-IP
 add list=JP address=162.90.192.0/24 comment=JP-IP
-add list=JP address=162.120.152.0/21 comment=JP-IP
 add list=JP address=162.120.176.0/27 comment=JP-IP
 add list=JP address=162.120.176.56/29 comment=JP-IP
 add list=JP address=162.120.176.64/27 comment=JP-IP
@@ -9680,6 +9726,7 @@ add list=JP address=173.239.233.0/24 comment=JP-IP
 add list=JP address=173.239.246.0/24 comment=JP-IP
 add list=JP address=173.242.210.0/23 comment=JP-IP
 add list=JP address=173.244.112.8/29 comment=JP-IP
+add list=JP address=173.244.112.80/29 comment=JP-IP
 add list=JP address=174.136.209.0/24 comment=JP-IP
 add list=JP address=174.140.201.0/24 comment=JP-IP
 add list=JP address=174.140.202.0/24 comment=JP-IP
@@ -9739,7 +9786,6 @@ add list=JP address=176.97.73.90/32 comment=JP-IP
 add list=JP address=176.97.73.189/32 comment=JP-IP
 add list=JP address=176.103.241.0/24 comment=JP-IP
 add list=JP address=176.103.242.0/24 comment=JP-IP
-add list=JP address=176.113.100.0/22 comment=JP-IP
 add list=JP address=176.118.178.0/24 comment=JP-IP
 add list=JP address=176.119.149.0/24 comment=JP-IP
 add list=JP address=176.119.151.0/24 comment=JP-IP
@@ -9753,7 +9799,6 @@ add list=JP address=177.1.199.208/29 comment=JP-IP
 add list=JP address=177.2.184.0/21 comment=JP-IP
 add list=JP address=177.3.88.0/21 comment=JP-IP
 add list=JP address=177.4.80.0/20 comment=JP-IP
-add list=JP address=177.29.254.0/24 comment=JP-IP
 add list=JP address=178.83.178.0/24 comment=JP-IP
 add list=JP address=178.83.244.0/24 comment=JP-IP
 add list=JP address=178.92.33.0/24 comment=JP-IP
@@ -9815,7 +9860,9 @@ add list=JP address=180.87.149.0/28 comment=JP-IP
 add list=JP address=180.87.151.0/27 comment=JP-IP
 add list=JP address=180.87.151.32/28 comment=JP-IP
 add list=JP address=180.87.151.50/31 comment=JP-IP
+add list=JP address=180.87.151.54/31 comment=JP-IP
 add list=JP address=180.87.151.56/30 comment=JP-IP
+add list=JP address=180.87.151.60/31 comment=JP-IP
 add list=JP address=180.87.154.0/28 comment=JP-IP
 add list=JP address=180.87.154.16/29 comment=JP-IP
 add list=JP address=180.87.154.24/30 comment=JP-IP
@@ -10006,7 +10053,6 @@ add list=JP address=185.13.96.6/31 comment=JP-IP
 add list=JP address=185.13.97.12/31 comment=JP-IP
 add list=JP address=185.13.98.48/31 comment=JP-IP
 add list=JP address=185.13.99.6/31 comment=JP-IP
-add list=JP address=185.16.249.0/24 comment=JP-IP
 add list=JP address=185.18.222.0/24 comment=JP-IP
 add list=JP address=185.24.234.64/27 comment=JP-IP
 add list=JP address=185.24.235.64/27 comment=JP-IP
@@ -10077,8 +10123,9 @@ add list=JP address=185.242.217.0/24 comment=JP-IP
 add list=JP address=185.243.41.0/24 comment=JP-IP
 add list=JP address=185.248.84.0/24 comment=JP-IP
 add list=JP address=185.254.65.8/29 comment=JP-IP
-add list=JP address=185.254.65.32/27 comment=JP-IP
+add list=JP address=185.254.65.32/28 comment=JP-IP
 add list=JP address=185.254.65.136/29 comment=JP-IP
+add list=JP address=185.254.65.240/28 comment=JP-IP
 add list=JP address=185.254.72.0/24 comment=JP-IP
 add list=JP address=185.254.240.0/22 comment=JP-IP
 add list=JP address=186.247.39.0/24 comment=JP-IP
@@ -10331,6 +10378,7 @@ add list=JP address=192.172.242.0/23 comment=JP-IP
 add list=JP address=192.173.95.0/24 comment=JP-IP
 add list=JP address=192.173.102.0/24 comment=JP-IP
 add list=JP address=192.174.128.0/17 comment=JP-IP
+add list=JP address=192.177.59.0/24 comment=JP-IP
 add list=JP address=192.179.42.0/25 comment=JP-IP
 add list=JP address=192.188.73.0/24 comment=JP-IP
 add list=JP address=192.188.74.0/23 comment=JP-IP
@@ -10934,7 +10982,6 @@ add list=JP address=202.71.64.0/19 comment=JP-IP
 add list=JP address=202.72.48.0/20 comment=JP-IP
 add list=JP address=202.72.64.0/20 comment=JP-IP
 add list=JP address=202.72.100.0/24 comment=JP-IP
-add list=JP address=202.72.102.0/23 comment=JP-IP
 add list=JP address=202.73.5.0/24 comment=JP-IP
 add list=JP address=202.73.64.0/19 comment=JP-IP
 add list=JP address=202.73.136.0/21 comment=JP-IP
@@ -10993,7 +11040,6 @@ add list=JP address=202.89.230.0/26 comment=JP-IP
 add list=JP address=202.89.230.64/27 comment=JP-IP
 add list=JP address=202.89.240.0/21 comment=JP-IP
 add list=JP address=202.90.8.0/21 comment=JP-IP
-add list=JP address=202.90.176.0/20 comment=JP-IP
 add list=JP address=202.90.208.0/20 comment=JP-IP
 add list=JP address=202.91.48.0/20 comment=JP-IP
 add list=JP address=202.91.112.0/20 comment=JP-IP
@@ -11319,6 +11365,7 @@ add list=JP address=202.191.16.0/20 comment=JP-IP
 add list=JP address=202.191.112.0/21 comment=JP-IP
 add list=JP address=202.208.0.0/12 comment=JP-IP
 add list=JP address=202.224.0.0/11 comment=JP-IP
+add list=JP address=203.8.12.0/22 comment=JP-IP
 add list=JP address=203.9.176.0/21 comment=JP-IP
 add list=JP address=203.10.98.0/23 comment=JP-IP
 add list=JP address=203.14.212.0/24 comment=JP-IP
@@ -11422,7 +11469,8 @@ add list=JP address=203.104.178.0/23 comment=JP-IP
 add list=JP address=203.104.182.0/23 comment=JP-IP
 add list=JP address=203.104.186.0/23 comment=JP-IP
 add list=JP address=203.104.192.0/18 comment=JP-IP
-add list=JP address=203.105.64.0/19 comment=JP-IP
+add list=JP address=203.105.64.248/30 comment=JP-IP
+add list=JP address=203.105.94.0/24 comment=JP-IP
 add list=JP address=203.110.96.0/19 comment=JP-IP
 add list=JP address=203.110.224.0/21 comment=JP-IP
 add list=JP address=203.111.192.0/20 comment=JP-IP
@@ -11915,7 +11963,6 @@ add list=JP address=206.52.128.0/17 comment=JP-IP
 add list=JP address=206.54.16.0/20 comment=JP-IP
 add list=JP address=206.57.22.128/26 comment=JP-IP
 add list=JP address=206.63.136.0/24 comment=JP-IP
-add list=JP address=206.63.180.0/23 comment=JP-IP
 add list=JP address=206.83.104.0/24 comment=JP-IP
 add list=JP address=206.83.106.0/24 comment=JP-IP
 add list=JP address=206.83.109.0/24 comment=JP-IP
@@ -12084,7 +12131,17 @@ add list=JP address=210.4.203.0/24 comment=JP-IP
 add list=JP address=210.4.205.96/29 comment=JP-IP
 add list=JP address=210.4.207.0/24 comment=JP-IP
 add list=JP address=210.4.240.0/20 comment=JP-IP
-add list=JP address=210.7.96.0/19 comment=JP-IP
+add list=JP address=210.7.96.0/23 comment=JP-IP
+add list=JP address=210.7.98.0/24 comment=JP-IP
+add list=JP address=210.7.99.0/28 comment=JP-IP
+add list=JP address=210.7.99.16/30 comment=JP-IP
+add list=JP address=210.7.99.24/29 comment=JP-IP
+add list=JP address=210.7.99.32/27 comment=JP-IP
+add list=JP address=210.7.99.64/26 comment=JP-IP
+add list=JP address=210.7.99.128/25 comment=JP-IP
+add list=JP address=210.7.100.0/22 comment=JP-IP
+add list=JP address=210.7.104.0/21 comment=JP-IP
+add list=JP address=210.7.112.0/20 comment=JP-IP
 add list=JP address=210.7.128.0/17 comment=JP-IP
 add list=JP address=210.14.48.0/20 comment=JP-IP
 add list=JP address=210.17.161.0/24 comment=JP-IP
@@ -12475,6 +12532,7 @@ add list=JP address=221.32.0.0/11 comment=JP-IP
 add list=JP address=221.64.0.0/11 comment=JP-IP
 add list=JP address=221.96.0.0/12 comment=JP-IP
 add list=JP address=221.112.0.0/13 comment=JP-IP
+add list=JP address=221.120.118.0/23 comment=JP-IP
 add list=JP address=221.120.168.0/21 comment=JP-IP
 add list=JP address=221.121.160.0/20 comment=JP-IP
 add list=JP address=221.121.176.0/21 comment=JP-IP
@@ -12553,6 +12611,7 @@ add list=JP address=223.118.240.0/23 comment=JP-IP
 add list=JP address=223.119.28.0/23 comment=JP-IP
 add list=JP address=223.119.73.0/24 comment=JP-IP
 add list=JP address=223.119.200.0/24 comment=JP-IP
+add list=JP address=223.119.204.0/24 comment=JP-IP
 add list=JP address=223.132.0.0/14 comment=JP-IP
 add list=JP address=223.165.20.0/22 comment=JP-IP
 add list=JP address=223.165.32.0/19 comment=JP-IP
