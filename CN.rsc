@@ -68,7 +68,6 @@ add list=CN address=27.0.130.0/23 comment=CN-IP
 add list=CN address=27.0.132.0/22 comment=CN-IP
 add list=CN address=27.0.160.0/21 comment=CN-IP
 add list=CN address=27.0.204.0/22 comment=CN-IP
-add list=CN address=27.0.208.0/21 comment=CN-IP
 add list=CN address=27.8.0.0/13 comment=CN-IP
 add list=CN address=27.16.0.0/12 comment=CN-IP
 add list=CN address=27.36.0.0/14 comment=CN-IP
@@ -332,7 +331,6 @@ add list=CN address=43.248.232.0/22 comment=CN-IP
 add list=CN address=43.248.244.0/22 comment=CN-IP
 add list=CN address=43.249.136.0/22 comment=CN-IP
 add list=CN address=43.249.144.0/22 comment=CN-IP
-add list=CN address=43.249.168.0/22 comment=CN-IP
 add list=CN address=43.249.192.0/22 comment=CN-IP
 add list=CN address=43.249.236.0/22 comment=CN-IP
 add list=CN address=43.250.4.0/22 comment=CN-IP
@@ -477,6 +475,7 @@ add list=CN address=49.64.0.0/11 comment=CN-IP
 add list=CN address=49.112.0.0/13 comment=CN-IP
 add list=CN address=49.120.0.0/14 comment=CN-IP
 add list=CN address=49.140.0.0/15 comment=CN-IP
+add list=CN address=49.155.0.0/16 comment=CN-IP
 add list=CN address=49.208.0.0/14 comment=CN-IP
 add list=CN address=49.221.26.0/23 comment=CN-IP
 add list=CN address=49.221.64.0/19 comment=CN-IP
@@ -949,7 +948,6 @@ add list=CN address=103.52.176.0/22 comment=CN-IP
 add list=CN address=103.52.196.0/22 comment=CN-IP
 add list=CN address=103.53.124.0/23 comment=CN-IP
 add list=CN address=103.53.126.0/24 comment=CN-IP
-add list=CN address=103.53.208.0/24 comment=CN-IP
 add list=CN address=103.53.211.0/24 comment=CN-IP
 add list=CN address=103.54.48.0/22 comment=CN-IP
 add list=CN address=103.55.172.0/22 comment=CN-IP
@@ -1246,7 +1244,6 @@ add list=CN address=103.205.192.0/22 comment=CN-IP
 add list=CN address=103.205.252.0/22 comment=CN-IP
 add list=CN address=103.207.228.0/22 comment=CN-IP
 add list=CN address=103.208.12.0/22 comment=CN-IP
-add list=CN address=103.208.48.0/22 comment=CN-IP
 add list=CN address=103.209.112.0/22 comment=CN-IP
 add list=CN address=103.209.136.0/22 comment=CN-IP
 add list=CN address=103.210.170.0/23 comment=CN-IP
@@ -2969,11 +2966,7 @@ add list=CN address=182.48.96.0/20 comment=CN-IP
 add list=CN address=182.48.112.0/21 comment=CN-IP
 add list=CN address=182.50.8.0/21 comment=CN-IP
 add list=CN address=182.50.112.0/20 comment=CN-IP
-add list=CN address=182.51.114.0/23 comment=CN-IP
-add list=CN address=182.51.116.0/23 comment=CN-IP
-add list=CN address=182.51.118.0/24 comment=CN-IP
-add list=CN address=182.51.122.0/23 comment=CN-IP
-add list=CN address=182.51.124.0/24 comment=CN-IP
+add list=CN address=182.51.0.0/16 comment=CN-IP
 add list=CN address=182.54.0.0/17 comment=CN-IP
 add list=CN address=182.61.0.0/18 comment=CN-IP
 add list=CN address=182.61.128.0/19 comment=CN-IP
@@ -3566,10 +3559,7 @@ add list=CN address=211.90.128.0/18 comment=CN-IP
 add list=CN address=211.90.192.0/20 comment=CN-IP
 add list=CN address=211.90.216.0/21 comment=CN-IP
 add list=CN address=211.90.224.0/19 comment=CN-IP
-add list=CN address=211.91.0.0/18 comment=CN-IP
-add list=CN address=211.91.64.0/19 comment=CN-IP
-add list=CN address=211.91.96.0/20 comment=CN-IP
-add list=CN address=211.91.120.0/21 comment=CN-IP
+add list=CN address=211.91.0.0/17 comment=CN-IP
 add list=CN address=211.91.128.0/18 comment=CN-IP
 add list=CN address=211.91.216.0/21 comment=CN-IP
 add list=CN address=211.91.224.0/19 comment=CN-IP
@@ -3619,6 +3609,7 @@ add list=CN address=211.102.128.0/21 comment=CN-IP
 add list=CN address=211.102.144.0/21 comment=CN-IP
 add list=CN address=211.102.156.0/22 comment=CN-IP
 add list=CN address=211.102.160.0/20 comment=CN-IP
+add list=CN address=211.102.188.0/22 comment=CN-IP
 add list=CN address=211.102.192.0/23 comment=CN-IP
 add list=CN address=211.102.208.0/20 comment=CN-IP
 add list=CN address=211.102.240.0/21 comment=CN-IP
